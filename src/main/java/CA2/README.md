@@ -7,7 +7,7 @@ Specifically the deletion decisions as there are alot of edge cases.
 
 For demonstration reasons it has comments in it to explain to the user (you) what and why each dicison is made.
 
-Below you will find the prompts and 
+Below you will find the prompts and recources i used:
 
 Informational sources:
 
